@@ -1,0 +1,38 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build cache and temporary files
+.cache/
+.tmp/
+temp/
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
+
+# Debug files
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Python (if used locally)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IMPORTANT:
+# Do not ignore dist/
+# dist must be pushed to GitHub for Vercel deployment.

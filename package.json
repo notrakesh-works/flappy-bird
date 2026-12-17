@@ -1,0 +1,15 @@
+
+{
+  "name": "flappy-bird-game",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node build-min.js",
+    "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\""
+  },
+  "devDependencies": {
+    "clean-css": "^5.3.3",
+    "html-minifier-terser": "^7.2.0",
+    "terser": "^5.39.0"
+  }
+}
