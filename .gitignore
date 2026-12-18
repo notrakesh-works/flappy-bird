@@ -36,3 +36,6 @@ venv/
 # IMPORTANT:
 # Do not ignore dist/
 # dist must be pushed to GitHub for Vercel deployment.
+
+deploy.bat
+
